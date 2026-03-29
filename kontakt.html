@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kontakt & Anfrage – Villa Heydenreich Berlin</title>
+  <meta name="description" content="Kontaktieren Sie die Villa Heydenreich für Ihre Anfrage – Veranstaltungsanfragen, Besichtigungstermine und persönliche Beratung." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;1,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- NAVIGATION -->
+  <nav class="navbar">
+    <div class="nav-container">
+      <a href="index.html" class="nav-logo">
+        <span class="logo-main">Villa Heydenreich</span>
+        <span class="logo-sub">Berlin · Private Events</span>
+      </a>
+      <ul class="nav-links">
+        <li><a href="index.html">Start</a></li>
+        <li><a href="location.html">Die Location</a></li>
+        <li><a href="raeume.html">Räume</a></li>
+        <li><a href="events.html">Veranstaltungen</a></li>
+        <li><a href="catering.html">Catering</a></li>
+        <li><a href="galerie.html">Galerie</a></li>
+        <li><a href="kontakt.html" class="nav-cta">Anfrage</a></li>
+      </ul>
+      <button class="nav-toggle" aria-label="Menü öffnen">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- PAGE HERO -->
+  <section class="page-hero" style="min-height: 340px; height: 45vh;">
+    <div class="hero-bg" style="background-image: url('https://images.unsplash.com/photo-1464366400600-7168b8af9bc3?w=1920&q=70&auto=format&fit=crop');"></div>
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <nav class="breadcrumb">
+        <a href="index.html">Start</a>
+        <span>›</span>
+        <span>Kontakt & Anfrage</span>
+      </nav>
+      <h1 class="hero-title">Kontakt &<br>Anfrage</h1>
+    </div>
+  </section>
+
+  <!-- CONTACT SECTION -->
+  <section class="section">
+    <div class="section-inner">
+      <div class="contact-grid">
+
+        <!-- LEFT: Info -->
+        <div class="contact-info fade-up">
+          <div class="section-header">
+            <span class="section-label">Wir freuen uns auf Sie</span>
+            <h2 class="section-title" style="font-size: 2.2rem;">Sprechen wir über Ihr Event</h2>
+            <p class="section-subtitle" style="font-size: 0.95rem;">
+              Unser Eventteam steht Ihnen für alle Fragen rund um Ihre Veranstaltung
+              zur Verfügung – unverbindlich und mit dem nötigen Fachwissen.
+            </p>
+          </div>
+
+          <div class="contact-info-item">
+            <div class="contact-info-icon">📍</div>
+            <div class="contact-info-body">
+              <h4>Adresse</h4>
+              <address>
+                Villa Heydenreich GmbH<br />
+                Heydenreichstraße 14<br />
+                14193 Berlin-Grunewald
+              </address>
+            </div>
+          </div>
+
+          <div class="contact-info-item">
+            <div class="contact-info-icon">📞</div>
+            <div class="contact-info-body">
+              <h4>Telefon</h4>
+              <a href="tel:+493012345678">+49 30 1234 5678</a>
+              <p style="font-size: 0.8rem; margin-top: 0.3rem;">Mo – Fr: 9 – 18 Uhr · Sa: 10 – 16 Uhr</p>
+            </div>
+          </div>
+
+          <div class="contact-info-item">
+            <div class="contact-info-icon">✉️</div>
+            <div class="contact-info-body">
+              <h4>E-Mail</h4>
+              <a href="mailto:events@villa-heydenreich.de">events@villa-heydenreich.de</a>
+              <p style="font-size: 0.8rem; margin-top: 0.3rem;">Wir antworten innerhalb von 24 Stunden</p>
+            </div>
+          </div>
+
+          <div class="contact-info-item">
+            <div class="contact-info-icon">🕐</div>
+            <div class="contact-info-body">
+              <h4>Besichtigungen</h4>
+              <p>Termine nach Vereinbarung – gerne auch am Wochenende</p>
+            </div>
+          </div>
+
+          <div class="contact-info-item" style="border-bottom: none;">
+            <div class="contact-info-icon">🅿️</div>
+            <div class="contact-info-body">
+              <h4>Anreise</h4>
+              <p>S-Bahn Grunewald (S7) · 80 kostenfreie Parkplätze auf dem Gelände</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- RIGHT: Form -->
+        <div class="contact-form fade-up">
+          <div style="background: var(--color-cream); padding: 3.5rem;">
+            <span class="section-label">Eventanfrage</span>
+            <h3 style="font-family: var(--font-serif); font-size: 2rem; color: var(--color-charcoal); margin-bottom: 2.5rem;">Ihre Anfrage</h3>
+
+            <form id="contactForm" novalidate>
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="fname">Vorname *</label>
+                  <input type="text" id="fname" name="fname" placeholder="Max" required />
+                </div>
+                <div class="form-group">
+                  <label for="lname">Nachname *</label>
+                  <input type="text" id="lname" name="lname" placeholder="Mustermann" required />
+                </div>
+              </div>
+
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="email">E-Mail *</label>
+                  <input type="email" id="email" name="email" placeholder="max@beispiel.de" required />
+                </div>
+                <div class="form-group">
+                  <label for="phone">Telefon</label>
+                  <input type="tel" id="phone" name="phone" placeholder="+49 30 …" />
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="event-type">Art der Veranstaltung *</label>
+                <select id="event-type" name="event-type" required>
+                  <option value="" disabled selected>Bitte wählen …</option>
+                  <option value="hochzeit">Hochzeit</option>
+                  <option value="corporate">Corporate Event</option>
+                  <option value="gala">Gala / Soiree</option>
+                  <option value="privat">Privatfeier</option>
+                  <option value="kulturell">Kulturveranstaltung</option>
+                  <option value="sonstiges">Sonstiges</option>
+                </select>
+              </div>
+
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="event-date">Wunschtermin</label>
+                  <input type="date" id="event-date" name="event-date" />
+                </div>
+                <div class="form-group">
+                  <label for="guests">Gästezahl (ca.)</label>
+                  <select id="guests" name="guests">
+                    <option value="" disabled selected>Bitte wählen …</option>
+                    <option value="bis-50">Bis 50 Personen</option>
+                    <option value="50-100">50 – 100 Personen</option>
+                    <option value="100-200">100 – 200 Personen</option>
+                    <option value="200-350">200 – 350 Personen</option>
+                    <option value="350+">Über 350 Personen</option>
+                  </select>
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="rooms">Gewünschte Räumlichkeiten</label>
+                <select id="rooms" name="rooms">
+                  <option value="" disabled selected>Bitte wählen …</option>
+                  <option>Großer Ballsaal</option>
+                  <option>Wintergarten</option>
+                  <option>Rosensalon</option>
+                  <option>Bibliothek</option>
+                  <option>Parkterrasse</option>
+                  <option>Gesamte Villa (Exklusivbuchung)</option>
+                  <option>Noch offen / Beratung gewünscht</option>
+                </select>
+              </div>
+
+              <div class="form-group">
+                <label for="message">Ihre Nachricht</label>
+                <textarea id="message" name="message" placeholder="Erzählen Sie uns von Ihrem Event – je mehr Details, desto besser können wir Sie beraten …"></textarea>
+              </div>
+
+              <div class="form-group" style="flex-direction: row; align-items: flex-start; gap: 0.8rem; margin-bottom: 2rem;">
+                <input type="checkbox" id="privacy" name="privacy" required style="width:18px; height:18px; margin-top:3px; flex-shrink:0; accent-color: var(--color-gold);" />
+                <label for="privacy" style="text-transform: none; font-size: 0.82rem; letter-spacing: 0; color: var(--color-muted); line-height: 1.6;">
+                  Ich habe die <a href="#" style="color: var(--color-charcoal); text-decoration: underline;">Datenschutzerklärung</a> gelesen und stimme der Verarbeitung meiner Daten zur Bearbeitung meiner Anfrage zu. *
+                </label>
+              </div>
+
+              <button type="submit" class="btn btn-dark" style="width: 100%; justify-content: center; padding: 1.1rem;">
+                Anfrage absenden
+              </button>
+
+              <p class="form-note" style="text-align: center; margin-top: 1.5rem;">
+                * Pflichtfelder · Wir melden uns innerhalb von 24 Stunden bei Ihnen
+              </p>
+            </form>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- MAP -->
+  <div class="map-section">
+    <img
+      src="https://images.unsplash.com/photo-1560969184-10fe8719e047?w=1600&q=80&auto=format&fit=crop"
+      alt="Berlin Karte"
+      loading="lazy"
+    />
+    <div style="position:absolute; inset:0; display:flex; align-items:center; justify-content:center; pointer-events:none;">
+      <div style="background: var(--color-white); padding: 1.5rem 2.5rem; text-align:center; box-shadow: var(--shadow-lg);">
+        <p style="font-family: var(--font-serif); font-size: 1.2rem; color:var(--color-charcoal); margin-bottom:0.3rem;">Villa Heydenreich</p>
+        <p style="font-size: 0.8rem; color:var(--color-muted); letter-spacing:0.05em;">Heydenreichstraße 14 · 14193 Berlin-Grunewald</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <span class="logo-main">Villa Heydenreich</span>
+        <span class="logo-sub">Berlin · Private Events</span>
+        <p>Eine der exklusivsten Eventlocations Berlins – für Hochzeiten, Galas, Firmenfeiern und private Soireen seit 2008.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Navigation</h4>
+        <a href="location.html">Die Location</a>
+        <a href="raeume.html">Räume & Kapazitäten</a>
+        <a href="events.html">Veranstaltungen</a>
+        <a href="catering.html">Catering & Service</a>
+        <a href="galerie.html">Galerie</a>
+        <a href="kontakt.html">Kontakt & Anfrage</a>
+      </div>
+      <div class="footer-col">
+        <h4>Veranstaltungen</h4>
+        <a href="events.html">Hochzeiten</a>
+        <a href="events.html">Corporate Events</a>
+        <a href="events.html">Galas & Soireen</a>
+        <a href="events.html">Privatfeiern</a>
+      </div>
+      <div class="footer-col">
+        <h4>Kontakt</h4>
+        <address>Heydenreichstraße 14<br />14193 Berlin-Grunewald</address>
+        <a href="tel:+493012345678">+49 30 1234 5678</a>
+        <a href="mailto:events@villa-heydenreich.de">events@villa-heydenreich.de</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2025 Villa Heydenreich GmbH · <a href="#" style="color: inherit;">Impressum</a> · <a href="#" style="color: inherit;">Datenschutz</a></p>
+      <div class="footer-social">
+        <a href="#" class="social-link" aria-label="Instagram">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>
+        </a>
+        <a href="#" class="social-link" aria-label="Facebook">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Galerie – Villa Heydenreich Berlin</title>
+  <meta name="description" content="Bildergalerie der Villa Heydenreich – Innenräume, Veranstaltungen, Park und Architektur in beeindruckenden Fotos." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;1,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+  <style>
+    .gallery-filters {
+      display: flex;
+      gap: 0.5rem;
+      flex-wrap: wrap;
+      margin-bottom: 3rem;
+    }
+    .gallery-filter {
+      padding: 0.5rem 1.4rem;
+      font-size: 0.75rem;
+      font-weight: 500;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      border: 1px solid var(--color-border);
+      background: transparent;
+      color: var(--color-muted);
+      cursor: pointer;
+      transition: var(--transition);
+    }
+    .gallery-filter:hover,
+    .gallery-filter.active {
+      background: var(--color-charcoal);
+      border-color: var(--color-charcoal);
+      color: var(--color-white);
+    }
+    .gallery-masonry-item {
+      cursor: pointer;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- NAVIGATION -->
+  <nav class="navbar">
+    <div class="nav-container">
+      <a href="index.html" class="nav-logo">
+        <span class="logo-main">Villa Heydenreich</span>
+        <span class="logo-sub">Berlin · Private Events</span>
+      </a>
+      <ul class="nav-links">
+        <li><a href="index.html">Start</a></li>
+        <li><a href="location.html">Die Location</a></li>
+        <li><a href="raeume.html">Räume</a></li>
+        <li><a href="events.html">Veranstaltungen</a></li>
+        <li><a href="catering.html">Catering</a></li>
+        <li><a href="galerie.html">Galerie</a></li>
+        <li><a href="kontakt.html" class="nav-cta">Anfrage</a></li>
+      </ul>
+      <button class="nav-toggle" aria-label="Menü öffnen">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- PAGE HERO -->
+  <section class="page-hero">
+    <div class="hero-bg" style="background-image: url('https://images.unsplash.com/photo-1519167758481-83f550bb49b3?w=1920&q=85&auto=format&fit=crop');"></div>
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <nav class="breadcrumb">
+        <a href="index.html">Start</a>
+        <span>›</span>
+        <span>Galerie</span>
+      </nav>
+      <h1 class="hero-title">Eindrücke &<br>Impressionen</h1>
+    </div>
+  </section>
+
+  <!-- GALERIE -->
+  <section class="section">
+    <div class="section-inner">
+      <div class="section-header fade-up">
+        <span class="section-label">Bildergalerie</span>
+        <h2 class="section-title">Die Villa in Bildern</h2>
+        <p class="section-subtitle">Lassen Sie sich von der Schönheit unserer Location inspirieren.</p>
+      </div>
+
+      <div class="gallery-filters fade-up">
+        <button class="gallery-filter active">Alle</button>
+        <button class="gallery-filter">Räume</button>
+        <button class="gallery-filter">Hochzeiten</button>
+        <button class="gallery-filter">Corporate</button>
+        <button class="gallery-filter">Gala</button>
+        <button class="gallery-filter">Park & Außen</button>
+        <button class="gallery-filter">Catering</button>
+      </div>
+
+      <div class="gallery-masonry">
+
+        <div class="gallery-masonry-item fade-in"
+          data-lightbox="https://images.unsplash.com/photo-1519167758481-83f550bb49b3?w=1600&q=90&auto=format&fit=crop">
+          <img src="https://images.unsplash.com/photo-1519167758481-83f550bb49b3?w=700&q=80&auto=format&fit=crop" alt="Großer Ballsaal" loading="lazy" />
+          <div class="gallery-item-overlay"><div class="gallery-zoom">+</div></div>
+        </div>
+
+        <div class="gallery-masonry-item fade-in"
+          data-lightbox="https://images.unsplash.com/photo-1519225421980-715cb0215aed?w=1600&q=90&auto=format&fit=crop">
+          <img src="https://images.unsplash.com/photo-1519225421980-715cb0215aed?w=700&q=80&auto=format&fit=crop" alt="Hochzeit" loading="lazy" />
+          <div class="gallery-item-overlay"><div class="gallery-zoom">+</div></div>
+        </div>
+
+        <div class="gallery-masonry-item fade-in"
+          data-lightbox="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=1600&q=90&auto=format&fit=crop">
+          <img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=700&q=80&auto=format&fit=crop" alt="Parkterrasse" loading="lazy" />
+          <div class="gallery-item-overlay"><div class="gallery-zoom">+</div></div>
+        </div>
+
+        <div class="gallery-masonry-item fade-in"
+          data-lightbox="https://images.unsplash.com/photo-1464366400600-7168b8af9bc3?w=1600&q=90&auto=format&fit=crop">
+          <img src="https://images.unsplash.com/photo-1464366400600-7168b8af9bc3?w=700&q=80&auto=format&fit=crop" alt="Villa Außen" loading="lazy" />
+          <div class="gallery-item-overlay"><div class="gallery-zoom">+</div></div>
+        </div>
+
+        <div class="gallery-masonry-item fade-in"
+          data-lightbox="https://images.unsplash.com/photo-1533090161767-e6ffed986c88?w=1600&q=90&auto=format&fit=crop">
+          <img src="https://images.unsplash.com/photo-1533090161767-e6ffed986c88?w=700&q=80&auto=format&fit=crop" alt="Innenraum" loading="lazy" />
+          <div class="gallery-item-overlay"><div class="gallery-zoom">+</div></div>
+        </div>
+
+        <div class="gallery-masonry-item fade-in"
+          data-lightbox="https://images.unsplash.com/photo-1540575467063-178a50c2df87?w=1600&q=90&auto=format&fit=crop">
+          <img src="https://images.unsplash.com/photo-1540575467063-178a50c2df87?w=700&q=80&auto=format&fit=crop" alt="Corporate Event" loading="lazy" />
+          <div class="gallery-item-overlay"><div class="gallery-zoom">+</div></div>
+        </div>
+
+        <div class="gallery-masonry-item fade-in"
+          data-lightbox="https://images.unsplash.com/photo-1511795409834-ef04bbd61622?w=1600&q=90&auto=format&fit=crop">
+          <img src="https://images.unsplash.com/photo-1511795409834-ef04bbd61622?w=700&q=80&auto=format&fit=crop" alt="Gala Abend" loading="lazy" />
+          <div class="gallery-item-overlay"><div class="gallery-zoom">+</div></div>
+        </div>
+
+        <div class="gallery-masonry-item fade-in"
+          data-lightbox="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=1600&q=90&auto=format&fit=crop">
+          <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=700&q=80&auto=format&fit=crop" alt="Fine Dining" loading="lazy" />
+          <div class="gallery-item-overlay"><div class="gallery-zoom">+</div></div>
+        </div>
+
+        <div class="gallery-masonry-item fade-in"
+          data-lightbox="https://images.unsplash.com/photo-1517705008128-361805f42e86?w=1600&q=90&auto=format&fit=crop">
+          <img src="https://images.unsplash.com/photo-1517705008128-361805f42e86?w=700&q=80&auto=format&fit=crop" alt="Wintergarten" loading="lazy" />
+          <div class="gallery-item-overlay"><div class="gallery-zoom">+</div></div>
+        </div>
+
+        <div class="gallery-masonry-item fade-in"
+          data-lightbox="https://images.unsplash.com/photo-1431540015161-0bf868a2d407?w=1600&q=90&auto=format&fit=crop">
+          <img src="https://images.unsplash.com/photo-1431540015161-0bf868a2d407?w=700&q=80&auto=format&fit=crop" alt="Bibliothek" loading="lazy" />
+          <div class="gallery-item-overlay"><div class="gallery-zoom">+</div></div>
+        </div>
+
+        <div class="gallery-masonry-item fade-in"
+          data-lightbox="https://images.unsplash.com/photo-1467003909585-2f8a72700288?w=1600&q=90&auto=format&fit=crop">
+          <img src="https://images.unsplash.com/photo-1467003909585-2f8a72700288?w=700&q=80&auto=format&fit=crop" alt="Catering" loading="lazy" />
+          <div class="gallery-item-overlay"><div class="gallery-zoom">+</div></div>
+        </div>
+
+        <div class="gallery-masonry-item fade-in"
+          data-lightbox="https://images.unsplash.com/photo-1470753937643-efeb931202a9?w=1600&q=90&auto=format&fit=crop">
+          <img src="https://images.unsplash.com/photo-1470753937643-efeb931202a9?w=700&q=80&auto=format&fit=crop" alt="Private Feier" loading="lazy" />
+          <div class="gallery-item-overlay"><div class="gallery-zoom">+</div></div>
+        </div>
+
+        <div class="gallery-masonry-item fade-in"
+          data-lightbox="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=1600&q=90&auto=format&fit=crop">
+          <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=700&q=80&auto=format&fit=crop" alt="Architektur" loading="lazy" />
+          <div class="gallery-item-overlay"><div class="gallery-zoom">+</div></div>
+        </div>
+
+        <div class="gallery-masonry-item fade-in"
+          data-lightbox="https://images.unsplash.com/photo-1546171753-97d7626eba89?w=1600&q=90&auto=format&fit=crop">
+          <img src="https://images.unsplash.com/photo-1546171753-97d7626eba89?w=700&q=80&auto=format&fit=crop" alt="Cocktailbar" loading="lazy" />
+          <div class="gallery-item-overlay"><div class="gallery-zoom">+</div></div>
+        </div>
+
+        <div class="gallery-masonry-item fade-in"
+          data-lightbox="https://images.unsplash.com/photo-1510798831971-661eb04b3739?w=1600&q=90&auto=format&fit=crop">
+          <img src="https://images.unsplash.com/photo-1510798831971-661eb04b3739?w=700&q=80&auto=format&fit=crop" alt="Detail Innen" loading="lazy" />
+          <div class="gallery-item-overlay"><div class="gallery-zoom">+</div></div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="cta-section">
+    <div class="cta-bg" style="background-image: url('https://images.unsplash.com/photo-1519167758481-83f550bb49b3?w=1600&q=60&auto=format&fit=crop');"></div>
+    <div class="cta-content">
+      <div class="fade-up">
+        <span class="section-label">Besichtigung</span>
+        <h2 class="cta-title">Bilder sagen mehr<br>als tausend Worte.</h2>
+        <p class="cta-text">Erleben Sie die Villa persönlich – vereinbaren Sie einen Besichtigungstermin.</p>
+      </div>
+      <div class="cta-actions fade-up">
+        <a href="kontakt.html" class="btn btn-primary">Termin anfragen</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <span class="logo-main">Villa Heydenreich</span>
+        <span class="logo-sub">Berlin · Private Events</span>
+        <p>Eine der exklusivsten Eventlocations Berlins – für Hochzeiten, Galas, Firmenfeiern und private Soireen seit 2008.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Navigation</h4>
+        <a href="location.html">Die Location</a>
+        <a href="raeume.html">Räume & Kapazitäten</a>
+        <a href="events.html">Veranstaltungen</a>
+        <a href="catering.html">Catering & Service</a>
+        <a href="galerie.html">Galerie</a>
+        <a href="kontakt.html">Kontakt & Anfrage</a>
+      </div>
+      <div class="footer-col">
+        <h4>Veranstaltungen</h4>
+        <a href="events.html">Hochzeiten</a>
+        <a href="events.html">Corporate Events</a>
+        <a href="events.html">Galas & Soireen</a>
+        <a href="events.html">Privatfeiern</a>
+      </div>
+      <div class="footer-col">
+        <h4>Kontakt</h4>
+        <address>Heydenreichstraße 14<br />14193 Berlin-Grunewald</address>
+        <a href="tel:+493012345678">+49 30 1234 5678</a>
+        <a href="mailto:events@villa-heydenreich.de">events@villa-heydenreich.de</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2025 Villa Heydenreich GmbH · <a href="#" style="color: inherit;">Impressum</a> · <a href="#" style="color: inherit;">Datenschutz</a></p>
+      <div class="footer-social">
+        <a href="#" class="social-link" aria-label="Instagram">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- LIGHTBOX -->
+  <div class="lightbox" id="lightbox">
+    <button class="lightbox-close" aria-label="Schließen">✕</button>
+    <img id="lightboxImg" src="" alt="Galerie" />
+  </div>
+
+  <script src="js/main.js"></script>
+  <script>
+    // Gallery filter buttons (simple visual only – no data-category filtering needed for static demo)
+    document.querySelectorAll('.gallery-filter').forEach(btn => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('.gallery-filter').forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+      });
+    });
+  </script>
+</body>
+</html>
