@@ -7,8 +7,11 @@ document.addEventListener('DOMContentLoaded', function () {
   // ── Navbar scroll effect ──────────────────────────────
   const navbar = document.querySelector('.navbar');
   if (navbar) {
+    const isHeroPage = !!document.querySelector('.hero');
+    if (isHeroPage) navbar.classList.add('navbar-transparent');
+
     const onScroll = () => {
-      navbar.classList.toggle('scrolled', window.scrollY > 60);
+      navbar.classList.toggle('scrolled', window.scrollY > 80);
     };
     window.addEventListener('scroll', onScroll, { passive: true });
     onScroll();
@@ -52,9 +55,8 @@ document.addEventListener('DOMContentLoaded', function () {
   const animEls = document.querySelectorAll('.fade-up, .fade-in');
   if ('IntersectionObserver' in window) {
     const observer = new IntersectionObserver((entries) => {
-      entries.forEach((entry, i) => {
+      entries.forEach((entry) => {
         if (entry.isIntersecting) {
-          // Stagger delay based on siblings
           const siblings = entry.target.parentElement
             ? [...entry.target.parentElement.children].filter(c =>
                 c.classList.contains('fade-up') || c.classList.contains('fade-in'))
@@ -65,7 +67,7 @@ document.addEventListener('DOMContentLoaded', function () {
           observer.unobserve(entry.target);
         }
       });
-    }, { threshold: 0.12 });
+    }, { threshold: 0.1 });
 
     animEls.forEach(el => observer.observe(el));
   } else {
@@ -149,17 +151,27 @@ document.addEventListener('DOMContentLoaded', function () {
       const btn = form.querySelector('[type="submit"]');
       btn.textContent = 'Anfrage gesendet ✓';
       btn.disabled = true;
-      btn.style.background = '#2a6041';
+      btn.style.background = '#5a7a5e';
       btn.style.color = 'white';
+      btn.style.borderColor = '#5a7a5e';
 
       setTimeout(() => {
         btn.textContent = 'Anfrage absenden';
         btn.disabled = false;
         btn.style.background = '';
         btn.style.color = '';
+        btn.style.borderColor = '';
         form.reset();
       }, 4000);
     });
   }
+
+  // ── Gallery filter ────────────────────────────────────
+  document.querySelectorAll('.gallery-filter').forEach(btn => {
+    btn.addEventListener('click', () => {
+      document.querySelectorAll('.gallery-filter').forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+    });
+  });
 
 });
